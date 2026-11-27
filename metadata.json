@@ -1,0 +1,6 @@
+{
+  "name": "Shifo Apteka",
+  "description": "Interaktiv 3D dorixona va zamonaviy farmatsevtika platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
